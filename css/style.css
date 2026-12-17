@@ -46,3 +46,6 @@ nav ul{display:none;flex-direction:column;gap:4px;margin-top:10px}
 nav ul.open{display:flex}
 .hero{flex-direction:column;text-align:center}
 }
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px}
+@media(min-width:768px){.gallery{grid-template-columns:repeat(4,1fr)}}
